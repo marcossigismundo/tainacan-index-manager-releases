@@ -28,7 +28,7 @@ A versão 1.6.0 foi testada com WordPress 6.9, Tainacan 1.4.1, PHP 8.2 e Elastic
 2. No WordPress, abra **Plugins > Adicionar plugin > Enviar plugin**, escolha o zip e ative.
 3. Em **Tainacan > Outros > Configurações da Indexação**, informe o endereço e a credencial do Elasticsearch.
 4. Clique em **Testar conexão** e depois em **Criar índice**. Todos os itens entram na fila.
-5. Ligue a indexação automática e acompanhe em **Tainacan > Outros > Gestão da Indexação**. Até a fila terminar, o banco de dados continua respondendo.
+5. Nas configurações, marque **Habilitar processamento automático de lotes** e salve. Acompanhe em **Tainacan > Outros > Gestão da Indexação**. Até a fila terminar, o banco de dados continua respondendo.
 
 ## Atualização
 
